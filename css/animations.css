@@ -1,0 +1,169 @@
+/* ============================================================
+   YUZAM STUDIO — Animations
+   Premium scroll reveals, hover effects, transitions
+   ============================================================ */
+
+/* ── Page Load Animation ── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes imageReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0% 0 0);
+  }
+}
+
+/* ── Hero Image Parallax ── */
+@keyframes heroZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+.hero__bg img {
+  animation: heroZoom 20s ease-out forwards;
+}
+
+/* ── Hero Content Entrance ── */
+.hero__content .text-overline {
+  animation: fadeInUp 0.8s ease both;
+  animation-delay: 0.3s;
+}
+
+.hero__title {
+  animation: fadeInUp 0.8s ease both;
+  animation-delay: 0.5s;
+}
+
+.hero__subtitle {
+  animation: fadeInUp 0.8s ease both;
+  animation-delay: 0.7s;
+}
+
+.hero__ctas {
+  animation: fadeInUp 0.8s ease both;
+  animation-delay: 0.9s;
+}
+
+/* ── Image Hover Effects ── */
+.image-hover-zoom {
+  overflow: hidden;
+}
+
+.image-hover-zoom img {
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.image-hover-zoom:hover img {
+  transform: scale(1.06);
+}
+
+/* ── Stagger Grid Items ── */
+.stagger-grid .reveal:nth-child(1) { transition-delay: 0.0s; }
+.stagger-grid .reveal:nth-child(2) { transition-delay: 0.1s; }
+.stagger-grid .reveal:nth-child(3) { transition-delay: 0.15s; }
+.stagger-grid .reveal:nth-child(4) { transition-delay: 0.2s; }
+.stagger-grid .reveal:nth-child(5) { transition-delay: 0.25s; }
+.stagger-grid .reveal:nth-child(6) { transition-delay: 0.3s; }
+.stagger-grid .reveal:nth-child(7) { transition-delay: 0.35s; }
+.stagger-grid .reveal:nth-child(8) { transition-delay: 0.4s; }
+
+/* ── Page Transition ── */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  background-color: var(--color-primary);
+  z-index: 9999;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  pointer-events: none;
+}
+
+/* ── Smooth Underline ── */
+.underline-hover {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-hover::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.underline-hover:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ── Loading Shimmer ── */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.img-placeholder {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg) 25%,
+    var(--color-bg-light) 50%,
+    var(--color-bg) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}

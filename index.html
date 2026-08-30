@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuzam Studio Srilanka — Pakistani Fashion, Delivered Across Sri Lanka</title>
+  <meta name="description" content="Yuzam Studio Srilanka brings premium Pakistani-crafted fashion to Sri Lanka. Explore our curated collection of elegant Pakistani clothing, dresses and suits.">
+  <meta name="keywords" content="Yuzam Studio Srilanka, Pakistani Clothing Sri Lanka, Pakistani Fashion Sri Lanka, Pakistani Dresses Sri Lanka, Women's Clothing Sri Lanka">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Yuzam Studio Srilanka — Art You Can Wear">
+  <meta property="og:description" content="Premium Pakistani-crafted fashion, delivered across Sri Lanka.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yuzamstudio.lk">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🌸</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════════ -->
+  <nav class="navbar navbar--transparent" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">Yuzam Studio</a>
+
+      <div class="navbar__links">
+        <a href="index.html" class="navbar__link navbar__link--active">Home</a>
+        <a href="collections.html" class="navbar__link">Collections</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="lookbook.html" class="navbar__link">Lookbook</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="javascript:void(0)" onclick="openWhatsApp()" class="navbar__whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">Home</a>
+    <a href="collections.html" class="mobile-menu__link">Collections</a>
+    <a href="about.html" class="mobile-menu__link">About</a>
+    <a href="lookbook.html" class="mobile-menu__link">Lookbook</a>
+    <a href="contact.html" class="mobile-menu__link">Contact</a>
+    <a href="javascript:void(0)" onclick="openWhatsApp()" class="mobile-menu__whatsapp">Chat on WhatsApp</a>
+  </div>
+
+
+  <main>
+    <!-- ══════════════════════════════════════════════
+         HERO SECTION
+         ══════════════════════════════════════════════ -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg">
+        <img src="images/hero/hero-home.jpg" alt="Elegant Pakistani fashion by Yuzam Studio Srilanka" loading="eager">
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content container">
+        <span class="text-overline">Yuzam Studio Srilanka</span>
+        <h1 class="hero__title">Art You<br>Can Wear.</h1>
+        <p class="hero__subtitle">Pakistani craftsmanship, delivered across Sri Lanka.</p>
+        <div class="hero__ctas">
+          <a href="collections.html" class="btn btn--white">Explore Collection</a>
+          <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn--ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         FEATURED COLLECTION
+         ══════════════════════════════════════════════ -->
+    <section class="section section--large featured" aria-label="Featured Collection">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="text-overline">New Arrivals</span>
+          <h2 class="heading-xl">Curated for You</h2>
+        </div>
+
+        <div class="product-grid stagger-grid">
+          <!-- Product 1 -->
+          <div class="product-card reveal">
+            <div class="product-card__image image-hover-zoom">
+              <img src="images/products/product-1.jpg" alt="Embroidered Lawn Suit - Pakistani Collection" loading="lazy">
+              <div class="product-card__overlay">
+                <a href="javascript:void(0)" onclick="openWhatsApp('Embroidered Lawn Suit')" class="btn btn--white">Enquire Now</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Pakistani Collection</p>
+              <h3 class="product-card__name">Embroidered Lawn Suit</h3>
+              <a href="javascript:void(0)" onclick="openWhatsApp('Embroidered Lawn Suit')" class="product-card__enquire">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card reveal">
+            <div class="product-card__image image-hover-zoom">
+              <img src="images/products/product-2.jpg" alt="Velvet Formal Kurta - Festive Edit" loading="lazy">
+              <div class="product-card__overlay">
+                <a href="javascript:void(0)" onclick="openWhatsApp('Velvet Formal Kurta')" class="btn btn--white">Enquire Now</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Festive Edit</p>
+              <h3 class="product-card__name">Velvet Formal Kurta</h3>
+              <a href="javascript:void(0)" onclick="openWhatsApp('Velvet Formal Kurta')" class="product-card__enquire">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card reveal">
+            <div class="product-card__image image-hover-zoom">
+              <img src="images/products/product-3.jpg" alt="Chiffon Rose Ensemble - New Arrivals" loading="lazy">
+              <div class="product-card__overlay">
+                <a href="javascript:void(0)" onclick="openWhatsApp('Chiffon Rose Ensemble')" class="btn btn--white">Enquire Now</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">New Arrivals</p>
+              <h3 class="product-card__name">Chiffon Rose Ensemble</h3>
+              <a href="javascript:void(0)" onclick="openWhatsApp('Chiffon Rose Ensemble')" class="product-card__enquire">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card reveal">
+            <div class="product-card__image image-hover-zoom">
+              <img src="images/products/product-4.jpg" alt="Emerald Festive Kurta - Festive Edit" loading="lazy">
+              <div class="product-card__overlay">
+                <a href="javascript:void(0)" onclick="openWhatsApp('Emerald Festive Kurta')" class="btn btn--white">Enquire Now</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Festive Edit</p>
+              <h3 class="product-card__name">Emerald Festive Kurta</h3>
+              <a href="javascript:void(0)" onclick="openWhatsApp('Emerald Festive Kurta')" class="product-card__enquire">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-lg reveal">
+          <a href="collections.html" class="btn btn--secondary">View All Collections</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         BRAND STORY
+         ══════════════════════════════════════════════ -->
+    <section class="section section--large brand-story" aria-label="Brand Story">
+      <div class="container">
+        <div class="brand-story__grid">
+          <div class="brand-story__image reveal image-hover-zoom">
+            <img src="images/about/brand-story.jpg" alt="Yuzam Studio - Pakistani craftsmanship" loading="lazy">
+          </div>
+          <div class="brand-story__content">
+            <span class="text-overline reveal">Our Story</span>
+            <h2 class="heading-xl reveal">Crafted in Pakistan.<br>Chosen for Sri Lanka.</h2>
+            <p class="text-body reveal">
+              Every piece in our collection is a testament to Pakistan's rich textile heritage — intricate embroidery, luxurious fabrics, and designs that blend tradition with modern elegance. We bring this artistry to the women of Sri Lanka, carefully curating collections that celebrate femininity, craftsmanship, and style.
+            </p>
+            <a href="about.html" class="btn btn--secondary reveal">Discover Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         WHY YUZAM
+         ══════════════════════════════════════════════ -->
+    <section class="section section--large features" aria-label="Why Yuzam">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="text-overline">Why Yuzam</span>
+          <h2 class="heading-xl">The Yuzam Difference</h2>
+        </div>
+
+        <div class="features__grid">
+          <!-- Feature 1 -->
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Pakistani Craftsmanship</h3>
+            <p class="feature-card__text">Authentic designs crafted by skilled artisans with generations of textile heritage.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="24" cy="24" r="20"/>
+                <path d="M16 24C16 20 20 16 24 16S32 20 32 24"/>
+                <path d="M12 24H36"/>
+                <path d="M24 4V44"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Curated Collections</h3>
+            <p class="feature-card__text">Every piece is carefully selected to bring you the finest in modern feminine fashion.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20L24 4L44 20V40C44 42.2 42.2 44 40 44H8C5.8 44 4 42.2 4 40V20Z"/>
+                <path d="M18 44V28H30V44"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Islandwide Delivery</h3>
+            <p class="feature-card__text">From Colombo to Kandy, we deliver premium fashion across Sri Lanka.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         INSTAGRAM GALLERY
+         ══════════════════════════════════════════════ -->
+    <section class="section section--large instagram-section" aria-label="Instagram Gallery">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="text-overline">@yuzamstudiosrilanka</span>
+          <h2 class="heading-xl">Follow the Story</h2>
+        </div>
+
+        <div class="instagram-grid stagger-grid">
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-1.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-2.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-3.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-4.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-5.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="instagram-grid__item reveal">
+            <img src="images/products/product-6.jpg" alt="Yuzam Studio Instagram" loading="lazy">
+            <div class="instagram-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </div>
+          </a>
+        </div>
+
+        <div class="text-center mt-lg reveal">
+          <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="btn btn--secondary">View Instagram</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         FINAL CTA
+         ══════════════════════════════════════════════ -->
+    <section class="final-cta" aria-label="Call to Action">
+      <div class="container">
+        <h2 class="final-cta__title reveal">Find Your Next Look.</h2>
+        <p class="final-cta__subtitle reveal">Explore our collection and order through WhatsApp.</p>
+        <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn--white reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <h3 class="footer__logo">Yuzam Studio</h3>
+          <p class="footer__tagline">Art you can wear. Pakistani-crafted fashion, delivering across Sri Lanka.</p>
+          <div class="footer__social mt-md">
+            <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="javascript:void(0)" onclick="openWhatsApp()" class="footer__social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="collections.html" class="footer__link">Collections</a>
+            <a href="about.html" class="footer__link">About</a>
+            <a href="lookbook.html" class="footer__link">Lookbook</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Collections</h4>
+          <div class="footer__links">
+            <a href="collections.html" class="footer__link">New Arrivals</a>
+            <a href="collections.html" class="footer__link">Pakistani Collection</a>
+            <a href="collections.html" class="footer__link">Festive Edit</a>
+            <a href="collections.html" class="footer__link">Everyday Edit</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <a href="javascript:void(0)" onclick="openWhatsApp()" class="footer__link">WhatsApp</a>
+            <a href="https://www.instagram.com/yuzamstudiosrilanka" target="_blank" rel="noopener" class="footer__link">Instagram</a>
+            <span class="footer__link">+94 70 166 1889</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2024 Yuzam Studio Srilanka. All rights reserved.</p>
+        <p class="footer__credit">Designed by Flux Media</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Floating WhatsApp Button -->
+  <a href="javascript:void(0)" onclick="openWhatsApp()" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
